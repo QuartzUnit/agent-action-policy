@@ -1,5 +1,7 @@
 # agent-action-policy
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [English](README.md)
 
 AI 에이전트를 위한 선언적 액션 정책 — 도구 호출 전에 승인, 거부, 또는 에스컬레이션합니다.
@@ -133,4 +135,4 @@ def execute_tool(tool: str, args: dict = None):
 
 ## 라이선스
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + No Claude)

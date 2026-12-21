@@ -1,5 +1,7 @@
 # agent-action-policy
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
 
 Declarative action policies for AI agents — approve, deny, or escalate any tool call before execution.
@@ -137,7 +139,7 @@ def execute_tool(tool: str, args: dict = None):
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 
 ---
